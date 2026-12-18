@@ -5,4 +5,3 @@ Sitemap: https://archivelab-kr.github.io/moabook/sitemap.xml
 Sitemap: https://archivelab-kr.github.io/pawshelf/sitemap.xml
 Sitemap: https://archivelab-kr.github.io/bibleanywhere/sitemap.xml
 Sitemap: https://archivelab-kr.github.io/shortcutmanager/sitemap.xml
-Sitemap: https://archivelab-kr.github.io/blog/sitemap.xml
